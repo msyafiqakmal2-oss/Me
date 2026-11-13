@@ -8,7 +8,8 @@ Here is a breakdown of how the code works :
 
     import random: This line imports Python's built-in random module, which allows the program to generate unpredictable numbers.and
 
-    angka_rahasia = random.randint(1, 10): The program picks a random integer between 1 and 10 (inclusive) and stores it in the variable angka_rahasia (the "secret number").
+    angka_rahasia = random.randint(1, 10): The program picks a random integer between 1 and 10 (inclusive) and stores it in the variable
+ angka_rahasia (the "secret number").
 
     percobaan = 0: This variable acts as a counter to keep track of how many attempts the player has made.
 
